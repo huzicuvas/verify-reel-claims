@@ -1,6 +1,9 @@
 ---
 name: verify-reel-claims
 description: Verify claims from reels, TikToks and short videos against the primary source, and extract the exact items a video mentions before reporting, installing or building anything from it. Use when a user shares a reel/video link, a tool claim, a gated repo, or a list video.
+license: MIT
+author: Huzaifa Imran (github.com/huzicuvas)
+version: 1.1.0
 ---
 
 # Verify Reel Claims Against the Primary Source
